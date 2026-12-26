@@ -22,7 +22,7 @@ import org.robolectric.annotation.Config
 import javax.crypto.KeyGenerator
 
 @RunWith(RobolectricTestRunner::class)
-@Config(sdk = [34])
+@Config(sdk = [34], application = android.app.Application::class)
 class ControlPlaneEngineTest {
     private lateinit var db: PaperclipDatabase
     private lateinit var vault: InMemorySecretsVault
